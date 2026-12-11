@@ -1,0 +1,1 @@
+ALTER TABLE `trips` ADD `cover_url` text;
